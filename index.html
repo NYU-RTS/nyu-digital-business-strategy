@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Business Strategy | NYU Stern | Spring 2026</title>
+    <meta
+      name="description"
+      content="Student-friendly course website for NYU Stern Digital Business Strategy (MKTG-UB 56), Spring 2026."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700;800&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="nav-shell">
+        <div class="brand">
+          <span class="brand-badge">NYU Stern</span>
+          <p>Digital Business Strategy</p>
+        </div>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          Menu
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="#schedule">Schedule</a>
+          <a href="#assignments">Assignments</a>
+          <a href="#grading">Grading</a>
+          <a href="#policies">Policies</a>
+        </nav>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">MKTG-UB 56 • Spring 2026</p>
+          <h1>Digital Business Strategy</h1>
+          <p class="lead">
+            A strategy and marketing-focused course on digital businesses,
+            platforms, and online growth models at NYU Stern.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#schedule">View Class Schedule</a>
+            <a class="btn btn-outline" href="#assignments">See Deliverables</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Course basics">
+          <h2>Course Basics</h2>
+          <dl>
+            <div>
+              <dt>Meets</dt>
+              <dd>Wednesdays, 4:55 PM–6:10 PM</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Tisch UC-24</dd>
+            </div>
+            <div>
+              <dt>Professor</dt>
+              <dd>Jeff Younger</dd>
+            </div>
+            <div>
+              <dt>Teaching Fellow</dt>
+              <dd>Megan Ortwein</dd>
+            </div>
+            <div>
+              <dt>Updated Syllabus</dt>
+              <dd>January 5, 2026</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="hero-strip" aria-label="Key milestones">
+        <article>
+          <p>Exam (in class)</p>
+          <strong>March 25, 2026</strong>
+        </article>
+        <article>
+          <p>Presentation Day</p>
+          <strong>April 22, 2026</strong>
+        </article>
+        <article>
+          <p>Final Report Due</p>
+          <strong>May 3, 2026 • 11:59 PM</strong>
+        </article>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section spotlight" aria-labelledby="week-heading">
+        <div class="section-header">
+          <p class="eyebrow">Semester Tracker</p>
+          <h2 id="week-heading">What’s Coming Up</h2>
+        </div>
+        <div class="spotlight-grid">
+          <article class="panel accent">
+            <h3>Current / Next Class</h3>
+            <p id="next-class-title" class="panel-title">Loading schedule…</p>
+            <p id="next-class-date" class="panel-subtitle"></p>
+            <ul id="next-class-tasks" class="task-list"></ul>
+          </article>
+          <article class="panel">
+            <h3>Major Deliverables</h3>
+            <ul class="milestone-list">
+              <li>
+                <span>Exam (in class)</span>
+                <time datetime="2026-03-25">Mar 25, 2026</time>
+              </li>
+              <li>
+                <span>Team photo post (before class)</span>
+                <time datetime="2026-04-01">Apr 1, 2026</time>
+              </li>
+              <li>
+                <span>Strategy presentation</span>
+                <time datetime="2026-04-22">Apr 22, 2026</time>
+              </li>
+              <li>
+                <span>Report + peer feedback due</span>
+                <time datetime="2026-05-03">May 3, 2026</time>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="schedule" class="section" aria-labelledby="schedule-heading">
+        <div class="section-header">
+          <p class="eyebrow">Weekly Flow</p>
+          <h2 id="schedule-heading">Class Schedule</h2>
+          <p>
+            Readings and Brightspace discussions are generally due before each
+            class. This version reorganizes the syllabus into a scannable
+            timeline.
+          </p>
+        </div>
+        <div id="schedule-list" class="schedule-list" aria-live="polite"></div>
+      </section>
+
+      <section id="grading" class="section" aria-labelledby="grading-heading">
+        <div class="section-header">
+          <p class="eyebrow">Assessment</p>
+          <h2 id="grading-heading">Grading Breakdown</h2>
+        </div>
+        <div class="grading-grid">
+          <article class="grade-card">
+            <div class="grade-label">
+              <span>Attendance, Discussion, Engagement</span>
+              <strong>20%</strong>
+            </div>
+            <div class="grade-bar"><span style="--fill: 20%"></span></div>
+          </article>
+          <article class="grade-card">
+            <div class="grade-label">
+              <span>Exam</span>
+              <strong>30%</strong>
+            </div>
+            <div class="grade-bar"><span style="--fill: 30%"></span></div>
+          </article>
+          <article class="grade-card">
+            <div class="grade-label">
+              <span>Business Strategy Presentation</span>
+              <strong>20%</strong>
+            </div>
+            <div class="grade-bar"><span style="--fill: 20%"></span></div>
+          </article>
+          <article class="grade-card">
+            <div class="grade-label">
+              <span>Business Strategy Report</span>
+              <strong>30%</strong>
+            </div>
+            <div class="grade-bar"><span style="--fill: 30%"></span></div>
+          </article>
+          <article class="grade-card note">
+            <div class="grade-label">
+              <span>Team Peer Feedback Survey</span>
+              <strong>Required</strong>
+            </div>
+            <p>Due Sunday, May 3, 2026.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="assignments" class="section" aria-labelledby="assignments-heading">
+        <div class="section-header">
+          <p class="eyebrow">Core Deliverables</p>
+          <h2 id="assignments-heading">Assignments & Expectations</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="info-card">
+            <h3>Exam</h3>
+            <p>
+              In-class exam on <strong>March 25, 2026</strong>. Review cases,
+              course concepts, and glossary materials.
+            </p>
+            <p>
+              Makeup exam is only for documented medical illness (per syllabus
+              guidance). Moses Center arrangements must be made in advance.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3>Business Strategy Report</h3>
+            <p>
+              Group project (~5 students) analyzing a digital company and making
+              a specific strategy recommendation to improve profit/growth.
+            </p>
+            <ul>
+              <li>Approx. 8 pages, single-spaced (excluding appendices)</li>
+              <li>Company must be approved by professor/TF</li>
+              <li>Use strong research beyond basic web search</li>
+              <li>One group member submits to Brightspace/Turnitin</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <h3>Presentation</h3>
+            <p>
+              Group presentation on <strong>April 22, 2026</strong> with a
+              concise <strong>3-minute presentation</strong> and
+              <strong>2-minute Q&amp;A</strong>.
+            </p>
+            <p>
+              Focus on strategy, evidence, and engaging the audience with clear
+              takeaways.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="report-heading">
+        <div class="section-header">
+          <p class="eyebrow">Project Blueprint</p>
+          <h2 id="report-heading">Business Strategy Report Structure</h2>
+          <p>
+            The syllabus emphasizes a strong strategic claim, evidence-based
+            reasoning, and direct use of course frameworks.
+          </p>
+        </div>
+        <div class="framework-grid">
+          <article>
+            <h3>1. Introduction (~1 page)</h3>
+            <p>
+              State your claim, summarize key findings, and preview the business
+              components that support your argument.
+            </p>
+          </article>
+          <article>
+            <h3>2. Analysis (3–4 pages)</h3>
+            <p>
+              Analyze the company’s business model and relevant digital strategy
+              components. Explain how and why, not just what.
+            </p>
+          </article>
+          <article>
+            <h3>3. Recommendation (2–3 pages)</h3>
+            <p>
+              Propose a specific strategy for future growth and connect it
+              directly to the prior analysis.
+            </p>
+          </article>
+          <article>
+            <h3>4. Appendices + Works Cited</h3>
+            <p>
+              Use APA, MLA, or Chicago formatting. This section does not count
+              toward the page limit.
+            </p>
+          </article>
+          <article>
+            <h3>5. Team Reflection (1 page)</h3>
+            <p>
+              Explain how your thinking changed, how research/tools were used
+              (including GenAI), and where your report is strongest/weakest.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="policies" class="section" aria-labelledby="policies-heading">
+        <div class="section-header">
+          <p class="eyebrow">Course Rules</p>
+          <h2 id="policies-heading">Academic Integrity & AI Use</h2>
+        </div>
+        <div class="policy-layout">
+          <article class="policy-card">
+            <h3>AI Use (Allowed Support)</h3>
+            <ul>
+              <li>Summarization and organization</li>
+              <li>Brainstorming and clarifications</li>
+              <li>Research overviews and comprehension support</li>
+              <li>Grammar/text refinement</li>
+              <li>Transcriptions and visual generation</li>
+            </ul>
+          </article>
+          <article class="policy-card danger">
+            <h3>AI Restrictions (Do Not)</h3>
+            <ul>
+              <li>Use AI to bypass learning or core analysis</li>
+              <li>Submit raw AI outputs as your own work</li>
+              <li>Use AI during exams</li>
+              <li>Skip citation/disclosure when AI informed your work</li>
+              <li>Replace individualized reflection with AI text</li>
+            </ul>
+          </article>
+          <article class="policy-card wide">
+            <h3>What You Must Do</h3>
+            <p>
+              If your team uses AI, disclose how it was used in the required
+              report reflection. Verify AI-supported claims by checking credible
+              sources. Final assignment writing must be your own.
+            </p>
+            <p>
+              The syllabus treats unattributed copied text from AI (or any
+              source) as an academic integrity violation.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="support-heading">
+        <div class="section-header">
+          <p class="eyebrow">Support</p>
+          <h2 id="support-heading">Student Resources & Logistics</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="info-card">
+            <h3>Participation & Attendance</h3>
+            <p>
+              Attendance is required. Come prepared to discuss readings and post
+              in Brightspace Discussions before class.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Accessibility</h3>
+            <p>
+              Contact the Moses Center early for accommodations and exam setup.
+              The syllabus notes at least one week lead time for exam
+              accommodations.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Wellness & Inclusion</h3>
+            <p>
+              The course includes inclusion, wellness, and religious observance
+              guidance and encourages students to raise conflicts early.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <p class="footer-title">Digital Business Strategy • NYU Stern</p>
+        <p>
+          Student-facing syllabus website based on the course document (Spring
+          2026).
+        </p>
+      </div>
+      <p class="footer-note">
+        Verify all deadlines and reading updates in Brightspace and the official
+        syllabus.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
